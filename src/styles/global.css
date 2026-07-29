@@ -179,22 +179,16 @@ a {
   gap: 8px;
 }
 
-.overview-filter__label {
+.overview-filter span {
   color: var(--color-text-muted);
   font-size: 13px;
   font-weight: 600;
 }
 
-.overview-filter__control {
-  position: relative;
-  display: block;
-}
-
 .overview-filter select {
   width: 100%;
   height: 46px;
-  appearance: none;
-  padding: 0 42px 0 14px;
+  padding: 0 12px;
   color: var(--color-text);
   background: #fbfbfd;
   border: 1px solid var(--color-border);
@@ -216,15 +210,6 @@ a {
 .overview-filter select:focus-visible {
   border-color: var(--color-primary);
   box-shadow: 0 0 0 3px rgba(109, 74, 255, 0.12);
-}
-
-.overview-filter__control svg {
-  position: absolute;
-  top: 50%;
-  right: 14px;
-  color: var(--color-text-muted);
-  pointer-events: none;
-  transform: translateY(-50%);
 }
 
 .kpi-grid {
