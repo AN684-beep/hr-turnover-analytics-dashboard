@@ -1,0 +1,15 @@
+:root {
+  --color-background: #f7f7fb;
+  --color-surface: #ffffff;
+  --color-primary: #6d4aff;
+  --color-primary-soft: #f0edff;
+  --color-primary-hover: #5f3bea;
+  --color-text: #24212e;
+  --color-text-muted: #777382;
+  --color-border: #e8e7ed;
+  --sidebar-width: 280px;
+  --content-max-width: 1540px;
+  --radius-large: 16px;
+  --radius-medium: 14px;
+  --transition-fast: 160ms ease;
+}
